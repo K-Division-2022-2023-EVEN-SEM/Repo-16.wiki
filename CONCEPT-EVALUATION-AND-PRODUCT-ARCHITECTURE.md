@@ -16,12 +16,11 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 |3|Portability | 7| + | Dattum | + | + | 
 |4|weight | 6 | 0| Dattum | 0| + | 
 |5|user friendly | 9| + | Dattum | + | -- | 
-
 | |Score(+) |   | 32 |  00 | 16 | 7 | 
 | |Score   (-) |   | 0 |  00 | 24 | 26| 
 |  |   |   |   |   |   |  |
 |  |   |   |   |   |   |  |
-|Total |   | | 32 | 0 |-8 | -19| 
+|Total |   | | 32 | 0 |-8 | -19|
 
 
 ## 5.3 Justifications
