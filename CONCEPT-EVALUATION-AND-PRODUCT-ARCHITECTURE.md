@@ -47,4 +47,41 @@ Design No. | Objective | Score Allocated | Justification for the Score
 -|Portability | (+) |It is Portable.
 -|Durability| (+) |Less durable due to use of shafts.
 -|Cost | (--) |Cheaper.
-## 5.3 selected Design
+## 5.4 selected Design
+![236368215-6ff6b334-ad15-4371-8c7c-089ae0d06915](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/7e6a6e1e-d64d-43bd-888a-c66473af468b)
+## 5.5erffx subsystems
+
+
+SL. No. | Subsystem
+---------|---------|
+1 | Leg unit
+2 | Shoulder unit
+3 | Hands unit
+4 | Waist unit
+
+ Interaction Details
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
+Spatial | no | no| no
+Data | no| yes| yes
+Material | yes | yes | no
+
+ 
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
+Spatial | no | no| no
+Data | no| no | yes
+Material | yes| yes | yes
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
+Spatial | no| yes | no
+Data | yes| no | yes
+Material | yes| yes| yes
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+------------|-------------|--------------|----------
+Spatial | no | no | Yes
+Data | yes| yes | yes
+Material | no| no| yes
