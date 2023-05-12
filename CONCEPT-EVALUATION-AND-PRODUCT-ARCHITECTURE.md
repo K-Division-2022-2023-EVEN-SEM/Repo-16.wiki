@@ -18,8 +18,6 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 |5|user friendly | 9| + | Dattum | + | -- | 
 | |Score(+) |   | 32 |  00 | 16 | 7 | 
 | |Score   (-) |   | 0 |  00 | 24 | 26| 
-|  |   |   |   |   |   |  |
-|  |   |   |   |   |   |  |
 |Total |   | | 32 | 0 |-8 | -19|
 
 
@@ -48,8 +46,8 @@ Design No. | Objective | Score Allocated | Justification for the Score
 -|Cost | (--) |Cheaper.
 ## 5.4 selected Design
 ![236368215-6ff6b334-ad15-4371-8c7c-089ae0d06915](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/7e6a6e1e-d64d-43bd-888a-c66473af468b)
-## 5.5erffx subsystems
 
+## 5.5 subsystems
 
 SL. No. | Subsystem
 ---------|---------|
