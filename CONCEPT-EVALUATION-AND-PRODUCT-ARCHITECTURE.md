@@ -19,6 +19,6 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 
 | |Score(+) |   | 32 |  00 | 16 | 7 | 
 | |Score   (-) |   | 0 |  00 | 24 | 26| 
-|  |   |   |   |   |   |  |
-|  |   |   |   |   |   |  |
+|  |   |   |   |   |   |  
+|  |   |   |   |   |   |  
 |Total |   | | 32 | 0 |-8 | -19| 
