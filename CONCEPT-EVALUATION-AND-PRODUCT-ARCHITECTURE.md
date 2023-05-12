@@ -10,7 +10,7 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 
 
 |SL.NO|Design Objectives | Weights | DESIGN 1| DESIGN 2| DESIGN 3 | DESIGN 4|
-|--|-- | -- | -- | -- | -- | -- | --|
+|--|-- | -- | -- | -- | -- | -- | 
 |1|Cost | 8| + | Dattum | - | -| 
 |2|size | 8| +| Dattum | -- | 0 | 
 |3|Portability | 7| + | Dattum | + | + | 
