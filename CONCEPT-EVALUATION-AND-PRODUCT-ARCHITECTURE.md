@@ -24,38 +24,27 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 |Total |   | | 32 | 0 |-8 | -19| 
 
 
-
-# 5.3 JUSTIFICATION FOR THE SCORES GIVEN.
-
-
-
-|Design No. | Objective | Score Allocated | Justification for the Score|
-|-- | -- | -- | --|
-|1 | compact | - | The components require more space.|
-| |Ease of Use | ++ | It is eco-friendly as it doesnt give any radiations or harmful byproducts.|
-| |Portability | + | It is easy to carry wherever we go and it can be dismanteled.|
-| |Use of Standard Parts | ++ | All the components are easily available.|
-| |input format | + | Voice detectors and devices are easily available.|
-| |output format | ++ | The user can easily access the braille text.|
-| |cost | - | The products are of high cost.|
-|2 | Compact | ++ | It requires very less space.|
-| |Ease of use | - | It is harmful for the environment,|
-| |Portability | + | It is easy to carry.|
-| |use of standard parts | + | All the components are easily available.|
-| |input format | - | Input cannot be easily specified.|
-| |output format | + | The output is efficiently printed.|
-| |Cost | -- | The fluids cost high.|
-|3 | compact | + | The glove and the components are small.|
-| |Ease of use | - | Not eco-friendly as they produce eletrical signals.|
-| |Portability | ++ | It can be easily portable.|
-| |Use of Standard Parts | -- | The minute parts are not easily available.|
-| |Input format | + | Code can be easily input.|
-|  | Output format | + | the user can easily sense the format.|
-| | cost | -- | the parts used are of high cost.|
-|4 | comapct | - | it requires more space.|
-| |Ease of Use | + | As we are using spring here so we can handle easily. |
-| |Portability | + | It is portable .|
-| |Use of Standard Parts | ++ | All parts are easily available.|
-| |Input format | - | OCR require some bright light and are cost effective.|
-| |Output format | + | the spring mechanism enables the user to access the text.|
-| |Cost | - | some parts are of high cost.|
+## 5.3 Justifications
+Design No. | Objective | Score Allocated | Justification for the Score
+-- | -- | -- | --
+1 | Safety | (++) | the motors are housed inside.
+-|User friendly | (+) | Its is easy to use.
+-|Portability | (++) | It is portable
+-|Durability| (+) |Less damage to motor as they are not exposed
+-|Cost | (--) |  as sams as datum
+2 | Safety | Datum |It is safe.
+-|User friendly | Datum |It is easy to use.
+-|Portability | Datum |It is portable.
+-|Durability| Datum |It is durable.
+-|Cost | Datum |It is cost efficient.
+3 | Safety | (--)|Safe due to curved edges.
+-|User friendly| (++) |Quite difficult Due to Voice input.
+-|Portability | (+) |Hard to move as it is heavy.
+-|Durability| - |Very durable.
+-|Cost | -- |Little bit high.
+4 | Safety | (+) |Less safe due to sharp edges.
+-|User friendly | - |Little difficult due to pressence of wired control.
+-|Portability | (+) |It is Portable.
+-|Durability| (+) |Less durable due to use of shafts.
+-|Cost | (--) |Cheaper.
+## 5.3 selected Design
