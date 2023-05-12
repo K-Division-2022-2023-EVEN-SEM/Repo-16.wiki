@@ -4,7 +4,7 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 |---|----|-----|
 |1.|cost|8|
 |2.|size|8|
-|3.|Probablity|7|
+|3.|Portablity|7|
 |4.|weight|6|
 |5|user friendly|9|
 
@@ -27,25 +27,25 @@ A Sports foundation in Hubli artifacts to display the yoga and exercises pattern
 ## 5.3 Justifications
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
-1 | Safety | (++) | the motors are housed inside.
+1 | weight | (++) | a bit of over weight
 -|User friendly | (+) | Its is easy to use.
 -|Portability | (++) | It is portable
--|Durability| (+) |Less damage to motor as they are not exposed
+-|size| (+) |small in size
 -|Cost | (--) |  as sams as datum
-2 | Safety | Datum |It is safe.
--|User friendly | Datum |It is easy to use.
+2 | weight | Datum |Its  weight is perfect
+-|User friendly | Datum |It is user friendly
 -|Portability | Datum |It is portable.
--|Durability| Datum |It is durable.
+-|size| Datum |Its size is perfect
 -|Cost | Datum |It is cost efficient.
-3 | Safety | (--)|Safe due to curved edges.
+3 | weight | (--)|Its too heavy
 -|User friendly| (++) |Quite difficult Due to Voice input.
 -|Portability | (+) |Hard to move as it is heavy.
--|Durability| - |Very durable.
+-|size| - | Its a bit big
 -|Cost | -- |Little bit high.
-4 | Safety | (+) |Less safe due to sharp edges.
--|User friendly | - |Little difficult due to pressence of wired control.
+4 | weight| (+) |Heavy due to many motors
+-|User friendly | - |Little difficult due to presence of wired control.
 -|Portability | (+) |It is Portable.
--|Durability| (+) |Less durable due to use of shafts.
+-|size| (+) |Its big in size
 -|Cost | (--) |Cheaper.
 ## 5.4 selected Design
 ![236368215-6ff6b334-ad15-4371-8c7c-089ae0d06915](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/7e6a6e1e-d64d-43bd-888a-c66473af468b)
