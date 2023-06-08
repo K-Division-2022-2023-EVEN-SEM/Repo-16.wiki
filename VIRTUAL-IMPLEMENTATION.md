@@ -2,7 +2,7 @@
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 ---|---|--|--|--|--|
 1|Arduino|OTS|Arduino Mega 2560|1|-|
-2|Servo Motor|OTS|Mg995|6|-|
+2|Servo Motor|OTS|Mg995|16|-|
 3|Parts/Body Material|Foam Board|2mm|-|Blade|
 4|Adapter|OTS|5V|1|-|
 
