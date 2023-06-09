@@ -44,14 +44,14 @@ When the robot is performing Purnanaukasana, BLUE led bulb lights up.
 When the robot senses any disturbance near it while the bot is working, RED-led lights up.
 Else, the lights remain off.
 
-# CONTROL
+## CONTROL
 
 ![control](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/e608b557-a27e-4806-a5a8-c148582f4e3c)
 
 This system takes the input for the type of yoga asana, Ardhanaukasana or Purnanaukasana
 It senses if there is a disturbance near the bot while it is operating. RED led lights up if there is any, and the bot's movement stops.
  
-# 6.2 CIRCUIT DIAGRAM
+## 6.2 CIRCUIT DIAGRAM
 
 MOTION
 ![motion](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/8784fad3-3663-45e9-80d9-599651e50c5f)
@@ -72,18 +72,18 @@ COMPLETE CIRCUIT
 NOTE: In the circuit above, the sensor shown is PIR sensor, but is labelled as IR sensor.
 Why? The software did not incoperate IR sensor, but this project needs one. A PIR sensor is used in it's place as it has the same pins.
 
-#6.3 CIRCUIT STIMULATIONS
+##6.3 CIRCUIT STIMULATIONS
 
 
-#6.4 FLOW CHARTS
+##6.4 FLOW CHARTS
 
-#INDICATION
+##INDICATION
 ![FC](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bd1fa82a-c03e-4a90-b93d-7c65065897e7)
 
-#MOTION
+##MOTION
 ![FC2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/27538c76-7d3a-44e8-a5ca-2c68dff2217a)
 
-#CONTROL
+##CONTROL
 ![fc 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/c42f187d-5fd9-436a-ab5f-e370526bf083)
 
 
