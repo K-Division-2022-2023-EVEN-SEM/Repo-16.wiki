@@ -12,3 +12,26 @@ Thinkercad Version of model
 ![thinker cad 2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bc349381-1afb-44d0-b680-c790f3d57d7a)
 
 This is a 3D model of motor subsystem ,the robots main body.The upper body and the lower body are controlled with the gear attached to servo motors.The upper body houses another servo which controls the movement of the arms.
+
+PARTS
+
+ARM
+![arm](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/71cf39db-cdd4-4173-9f15-681f37139bc8)
+
+BODY WITH HEAD
+![body with head](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/3ad7a540-ad3f-4f36-8dff-8b0ee514e84d)
+
+LEGS
+![legs](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/1857fc42-b6ee-4d15-a457-776c76eb902b)
+
+SHAFT HOLE
+![shaft hole](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/b18f06e0-05fa-4a81-a764-23bbd23e52e5)
+
+RESTING POSITION
+![resting position](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e50e96d-d9bb-4733-8aa7-604487d9b0e6)
+
+Ardhanaukasana
+![ardhanaukasana](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/7ef74d57-2794-4abb-a616-92b8e697c13b)
+
+
+
