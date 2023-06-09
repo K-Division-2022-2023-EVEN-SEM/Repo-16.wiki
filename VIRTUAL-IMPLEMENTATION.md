@@ -86,8 +86,8 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 ## CONTROL
 ![fc 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/c42f187d-5fd9-436a-ab5f-e370526bf083)
 
-
-
+## COMPLETE FLOW CHART
+![complete fc](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/9e1ddc06-2a8a-4667-9a8a-f50ef5c2605b)
 
 
 
