@@ -50,6 +50,15 @@ Else, the lights remain off.
 
 This system takes the input for the type of yoga asana, Ardhanaukasana or Purnanaukasana
 It senses if there is a disturbance near the bot while it is operating. RED led lights up if there is any, and the bot's movement stops.
+ 
+# 6.2 CIRCUIT DIAGRAM
+
+MOTION
+![motion](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/8784fad3-3663-45e9-80d9-599651e50c5f)
+
+INDICATION
+![2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bf6d9ef9-0106-4928-9275-0f9e8287d7dc)
+
 
 
 
