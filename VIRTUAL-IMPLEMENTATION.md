@@ -109,3 +109,27 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 |Button | _ | push botton | 2| |
 |speaker| | |1|_|
 |sensing unit|IR sensor|_|1| |
+## TOTAL
+
+|PART NAME |MATERIAL WITH WHICH THE PART IS MADE | SPECIFICATION OF THE PART | QUANTITY REQUIRED |FABRICATION | MASS|
+|----------|-------------------------------------|---------------------------|-------------------|----------|-----|
+|Bread board|plastic| | 2| |
+|servo motor|plastic gears|Tower pro SG90|3| |
+|complete body|Foam sheet| | |cutting|
+|gear|plastic|36T+25T|4+2|Laser cutting /3 D printing|
+|Shaft|nylon/steel|light weight|3| |
+|Button | | push button|2| |
+|speaker|Aluminium ,plastic,magnet|3W|1| |
+|IR sensor|pyroelectric material| |1| |
+|Arduino| |AT mega 2560|1| |
+|Jumper wires| | | | |
+|Nuts|metal| | | |
+|Bolts|Metal| | | |
+|washer| Metal/plastic| | | |
+
+
+
+
+
+
+
