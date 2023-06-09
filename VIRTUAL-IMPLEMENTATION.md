@@ -44,6 +44,15 @@ When the robot is performing Purnanaukasana, BLUE led bulb lights up.
 When the robot senses any disturbance near it while the bot is working, RED-led lights up.
 Else, the lights remain off.
 
+# CONTROL
+
+![control](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/e608b557-a27e-4806-a5a8-c148582f4e3c)
+
+This system takes the input for the type of yoga asana, Ardhanaukasana or Purnanaukasana
+It senses if there is a disturbance near the bot while it is operating. RED led lights up if there is any, and the bot's movement stops.
+
+
+
 
 
 
