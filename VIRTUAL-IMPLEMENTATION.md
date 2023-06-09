@@ -161,9 +161,12 @@ Therefore a Tower Pro SG-90 servo will be used.
 Reference Link:
 [Foam density](https://www.google.com/search?q=density+of+foam+board+for+modelling&ei=dGi7Yv2PCfKN4-EPkdGc8AY&ved=0ahUKEwj9mdn0gdH4AhXyxjgGHZEoB24Q4dUDCA4&uact=5&oq=density+of+foam+board+for+modelling&gs_lcp=Cgdnd3Mtd2l6EAMyBwghEAoQoAEyBwghEAoQoAEyBwghEAoQoAEyBwghEAoQoAE6BwgAEEcQsAM6BQghEKABOggIIRAeEBYQHToKCCEQHhAPEBYQHToECCEQFUoECEEYAEoECEYYAFCuAViTGmDYG2gBcAF4AIABxgGIAfsQkgEEMC4xM5gBAKABAcgBCMABAQ&sclient=gws-wiz)
 
+## 6.7 POWER SPECIFICATION
+Servo motor Operating Voltage = 5V
+Stall current = 650 mA
+Number of motors used = 3
+Factor of safety = 1.2
+Power required = (3 * 650mA * 1.2) @ 5V
 
-
-
-
-
-
+Total power required = 3 A @ 5V
+Power required for speaker: 5 W
