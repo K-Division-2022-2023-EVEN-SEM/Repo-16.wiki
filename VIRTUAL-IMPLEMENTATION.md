@@ -31,7 +31,7 @@ RESTING POSITION
 ![resting position](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e50e96d-d9bb-4733-8aa7-604487d9b0e6)
 
 Ardhanaukasana
-![ardhanaukasana](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/7ef74d57-2794-4abb-a616-92b8e697c13b)
+![ardhanaukasana](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/cce95c74-0db0-478f-b30d-4cf87f845ad5)
 
 
 
