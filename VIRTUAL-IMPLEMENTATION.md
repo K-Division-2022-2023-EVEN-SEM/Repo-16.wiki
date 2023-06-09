@@ -59,8 +59,17 @@ MOTION
 INDICATION
 ![2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bf6d9ef9-0106-4928-9275-0f9e8287d7dc)
 
-![3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/da899089-679f-49a5-8509-ce9b163137b4)
 CONTROL
+![3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/da899089-679f-49a5-8509-ce9b163137b4)
+
+COMPLETE CIRCUIT
+![CC](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/a33d773f-8a2d-409f-b83b-042632fbc9df)
+
+![4](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/159e127a-4988-412f-92f9-8352c070ad28)
+
+NOTE: In the circuit above, the sensor shown is PIR sensor, but is labelled as IR sensor.
+Why? The software did not incoperate IR sensor, but this project needs one. A PIR sensor is used in it's place as it has the same pins.
+
 
 
 
