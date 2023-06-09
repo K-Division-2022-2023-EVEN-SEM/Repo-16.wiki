@@ -33,17 +33,17 @@ RESTING POSITION
 ARDHANAUKASANA
 ![ardhanaukasana](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/cce95c74-0db0-478f-b30d-4cf87f845ad5)
 
-When the robot is performing Ardhanaukasana, YELLOW-led bulb lights up.
-When the robot is performing Purnanaukasana, BLUE led bulb lights up.
-When the robot senses any disturbance near it while the bot is working, RED-led lights up.
-Else, the lights remain off.
-
-
 PURNANAUKASANA
 ![puna](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/72d3a498-5ddc-4852-9f5e-42cf345b79d2)
 
 INDICATION
 ![indication](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/cf90e764-8e02-4e56-805d-50024ad25647)
+
+When the robot is performing Ardhanaukasana, YELLOW-led bulb lights up.
+When the robot is performing Purnanaukasana, BLUE led bulb lights up.
+When the robot senses any disturbance near it while the bot is working, RED-led lights up.
+Else, the lights remain off.
+
 
 
 
