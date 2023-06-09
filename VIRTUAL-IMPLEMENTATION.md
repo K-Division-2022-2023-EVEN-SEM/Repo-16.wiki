@@ -53,16 +53,16 @@ It senses if there is a disturbance near the bot while it is operating. RED led 
  
 ## 6.2 CIRCUIT DIAGRAM
 
-MOTION
+## MOTION
 ![motion](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/8784fad3-3663-45e9-80d9-599651e50c5f)
 
-INDICATION
+## INDICATION
 ![2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bf6d9ef9-0106-4928-9275-0f9e8287d7dc)
 
-CONTROL
+## CONTROL
 ![3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/da899089-679f-49a5-8509-ce9b163137b4)
 
-COMPLETE CIRCUIT
+## COMPLETE CIRCUIT
 ![CC](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/a33d773f-8a2d-409f-b83b-042632fbc9df)
 
 
@@ -89,8 +89,13 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 ## COMPLETE FLOW CHART
 ![complete fc](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/9e1ddc06-2a8a-4667-9a8a-f50ef5c2605b)
 
-
-
-
-
-
+## 6.4 BILL OF MATERIALS
+## MOTION
+|PART NAME |MATERIAL WITH WHICH THE PART IS MADE | SPECIFICATION OF THE PART | QUANTITY REQUIRED |FABRICATION | MASS|
+|----------|-------------------------------------|---------------------------|-------------------|----------|-----|
+|Breadboard | plastic                             | -                         |1                  | connections|   |
+|servo motor |plastic                             | Tower pro SG90            |3                  | _           |9g|
+|Adaptor |_|_| 1|_|
+|Body |Foam sheet |Light weight|_|cutting| |
+|Gear|plastic|x+25T|6|lazer cutting or 3 D printing| |
+|shaft | nylon/steel|light weight|3| | 5g|
