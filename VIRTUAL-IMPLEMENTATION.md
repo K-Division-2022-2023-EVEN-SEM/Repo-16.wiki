@@ -100,4 +100,12 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 |Gear|plastic|x+25T|6|lazer cutting or 3 D printing| |
 |shaft | nylon/steel|light weight|3| | 5g|
 ## INDICATION
-![indi](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/eea85cb0-9a17-4f1b-aae7-61819bf82934)
+|PART NAME |MATERIAL WITH WHICH THE PART IS MADE | SPECIFICATION OF THE PART | QUANTITY REQUIRED |FABRICATION | MASS|
+|----------|-------------------------------------|---------------------------|-------------------|----------|-----|
+|Indicator |Led light | | 3| |
+## CONTROL
+|PART NAME |MATERIAL WITH WHICH THE PART IS MADE | SPECIFICATION OF THE PART | QUANTITY REQUIRED |FABRICATION | MASS|
+|----------|-------------------------------------|---------------------------|-------------------|----------|-----|
+|Button | _ | push botton | 2| |
+|speaker| | |1|_|
+|sensing unit|IR sensor|_|1| |
