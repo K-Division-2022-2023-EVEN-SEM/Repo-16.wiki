@@ -99,3 +99,5 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 |Body |Foam sheet |Light weight|_|cutting| |
 |Gear|plastic|x+25T|6|lazer cutting or 3 D printing| |
 |shaft | nylon/steel|light weight|3| | 5g|
+## INDICATION
+![indi](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/eea85cb0-9a17-4f1b-aae7-61819bf82934)
