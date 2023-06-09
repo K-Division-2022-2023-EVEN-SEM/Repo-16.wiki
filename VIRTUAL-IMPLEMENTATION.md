@@ -127,6 +127,40 @@ Why? The software did not incoperate IR sensor, but this project needs one. A PI
 |Bolts|Metal| | | |
 |washer| Metal/plastic| | | |
 
+## 6.5 3D MODEL
+
+## Complete model
+![comp mod](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/3e85ce8f-7520-4bf4-b69b-31ff5c463989)
+## 6.6 MOTOR SIZING
+
+The volume of foam board for:
+
+Upper body (body + head + arms) = 201 cm^3
+Lower body = 110 cm^3
+density of foam board = 0.08 g/cm^3
+
+Mass of foam board required for :
+
+Upper body = 16.08 g
+lower body = 8.8 g
+(As the upper body has the greater mass, the calculation of the servo motor for the upper body is considered and is as follows)
+
+Mass of :
+
+servo motor = 9 g
+the shaft = 4.2 g
+gear = 6 g
+Total (body) = 35.28 g
+Coefficient of friction between gears = 0.3
+Factor of safety = 1.5
+(force/tension) F = m * g = 345.7 * 10^-3 kg/m^3
+(torque) T = 0.08 kg*cm
+
+Therefore a Tower Pro SG-90 servo will be used.
+
+Reference Link:
+[Foam density](https://www.google.com/search?q=density+of+foam+board+for+modelling&ei=dGi7Yv2PCfKN4-EPkdGc8AY&ved=0ahUKEwj9mdn0gdH4AhXyxjgGHZEoB24Q4dUDCA4&uact=5&oq=density+of+foam+board+for+modelling&gs_lcp=Cgdnd3Mtd2l6EAMyBwghEAoQoAEyBwghEAoQoAEyBwghEAoQoAEyBwghEAoQoAE6BwgAEEcQsAM6BQghEKABOggIIRAeEBYQHToKCCEQHhAPEBYQHToECCEQFUoECEEYAEoECEYYAFCuAViTGmDYG2gBcAF4AIABxgGIAfsQkgEEMC4xM5gBAKABAcgBCMABAQ&sclient=gws-wiz)
+
 
 
 
