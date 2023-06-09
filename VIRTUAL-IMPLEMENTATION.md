@@ -59,6 +59,9 @@ MOTION
 INDICATION
 ![2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bf6d9ef9-0106-4928-9275-0f9e8287d7dc)
 
+![3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/da899089-679f-49a5-8509-ce9b163137b4)
+CONTROL
+
 
 
 
