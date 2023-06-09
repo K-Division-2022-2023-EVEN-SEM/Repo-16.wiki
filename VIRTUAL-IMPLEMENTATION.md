@@ -72,18 +72,18 @@ COMPLETE CIRCUIT
 NOTE: In the circuit above, the sensor shown is PIR sensor, but is labelled as IR sensor.
 Why? The software did not incoperate IR sensor, but this project needs one. A PIR sensor is used in it's place as it has the same pins.
 
-##6.3 CIRCUIT STIMULATIONS
+## 6.3 CIRCUIT STIMULATIONS
 
 
-##6.4 FLOW CHARTS
+## 6.4 FLOW CHARTS
 
-##INDICATION
+## INDICATION
 ![FC](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bd1fa82a-c03e-4a90-b93d-7c65065897e7)
 
-##MOTION
+## MOTION
 ![FC2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/27538c76-7d3a-44e8-a5ca-2c68dff2217a)
 
-##CONTROL
+## CONTROL
 ![fc 3](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/c42f187d-5fd9-436a-ab5f-e370526bf083)
 
 
