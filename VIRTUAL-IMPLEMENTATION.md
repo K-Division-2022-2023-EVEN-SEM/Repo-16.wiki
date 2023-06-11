@@ -6,10 +6,25 @@
 |3.| shoulder unit|   
 |4.|Indication|
 The knee unit is involved in walking and is associated with lower part of the robot whereas elbow unit and shoulder unit are involved in pull ups and chest streching and is associated with upper part. Indication unit helps in knowing whether the robot is performing exercise or not.
-## 6.1 3D MODEL
+
+
  2D sketches
-![body](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/d25595ee-e8c2-4e70-a8c4-08ed6f941ec9)
-![leg](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/6d838018-3113-4c6d-b41a-a3add888e600)
-![hand](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/1cdcf98f-587a-4601-a530-d7c337a47cb6)
-## 6.3 FLOW CHART
+HAND
+![Autodesk Inventor Professional 2021 6_11_2023 8_19_36 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/33fe07e5-bcef-4ac2-b391-cd247110e380)
+
+LEG
+![Autodesk Inventor Professional 2021 6_11_2023 8_21_32 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/70a72e0a-83f9-4ed5-a6cc-4ac005aa0df9)
+
+MOTOR'S
+![Autodesk Inventor Professional 2021 6_11_2023 8_22_08 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/d707f2ca-1129-4b9b-b420-a8b0cfd0db3e)
+![Autodesk Inventor Professional 2021 6_11_2023 8_22_34 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/6d39963c-54d8-4216-87fd-534c7ea98862)
+![Autodesk Inventor Professional 2021 6_11_2023 8_23_02 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/4bc318ed-2b66-456d-8efb-68e428e0c7a4)
+
+BODY
+
+
+![Autodesk Inventor Professional 2021 6_11_2023 8_38_32 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/8a68b2a1-31eb-419f-a07e-2fee3d8b6920)
+
+3D MODEL
+![Autodesk Inventor Professional 2021 6_11_2023 8_20_45 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/277d9278-4b4d-4e83-8a18-58cfdb337f18)
 
