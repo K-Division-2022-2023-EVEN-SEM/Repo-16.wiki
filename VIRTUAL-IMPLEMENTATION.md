@@ -11,10 +11,9 @@ Thinkercad Version of model
 
 
 This is a 3D model of motor subsystem ,the robots main body.The upper body and the lower body are controlled with the gear attached to servo motors.The upper body houses another servo which controls the movement of the arms.
+
 ARM
-"D:\hand 2.ipt"
-
-
+hand 2.ipt
 
 When the robot is performing Ardhanaukasana, YELLOW-led bulb lights up.
 When the robot is performing Purnanaukasana, BLUE led bulb lights up.
