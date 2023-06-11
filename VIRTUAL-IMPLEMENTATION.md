@@ -1,6 +1,6 @@
 ## 6.0 PRESENT SUBSYSTEM
 |SUBSYSTEM |NAME|
-|-|---------  |   
+|-|------  |   
 |1.|Knee unit  |
 |2.|Elbow unit|
 |3.| Upper arm unit |   
