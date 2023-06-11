@@ -15,7 +15,7 @@ This is a 3D model of motor subsystem ,the robots main body.The upper body and t
 PARTS
 
 ARM
-![arm](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/71cf39db-cdd4-4173-9f15-681f37139bc8)
+"D:\hand 2.ipt"
 
 BODY WITH HEAD
 ![body with head](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/3ad7a540-ad3f-4f36-8dff-8b0ee514e84d)
