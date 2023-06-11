@@ -9,6 +9,7 @@ The knee unit is involved in walking and is associated with lower part of the ro
 
 
  2D sketches
+
 HAND
 ![Autodesk Inventor Professional 2021 6_11_2023 8_19_36 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/33fe07e5-bcef-4ac2-b391-cd247110e380)
 
