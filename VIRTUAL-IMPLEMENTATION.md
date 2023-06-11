@@ -1,15 +1,14 @@
 ## 6.0 PRESENT SUBSYSTEM
 |SUBSYSTEM |NAME|
 |--------- |-------  |   
-|1.        |MOTION   |
-|2.        |INDICATION|
-|3.        |  CONTROL |   
-
+|1.        |Knee unit  |
+|2.        |Elbow unit|
+|3.        | Upper arm unit |   
+|4. |Indication|
+The knee unit is involved in walking and is associated with lower part of the robot whereas elbow unit and upper arm unit are involved in pull ups and chest streching and is associated with upper part. Indication unit helps in knowing whether the robot is performing exercise or not.
 ## 6.1 3D MODEL
 Thinkercad Version of model
 
-![thinker cad](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/74f5a891-170a-4dd5-9489-900e1058edfc)
-![thinker cad 2](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bc349381-1afb-44d0-b680-c790f3d57d7a)
 
 This is a 3D model of motor subsystem ,the robots main body.The upper body and the lower body are controlled with the gear attached to servo motors.The upper body houses another servo which controls the movement of the arms.
 
