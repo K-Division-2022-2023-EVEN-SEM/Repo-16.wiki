@@ -28,4 +28,7 @@ BODY
 
 3D MODEL
 ![Autodesk Inventor Professional 2021 6_11_2023 8_20_45 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/277d9278-4b4d-4e83-8a18-58cfdb337f18)
+## 6.3 FLOW CHART
+SHOULDER UNIT
+![flow chart](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e5a2348-ff35-4e58-b0ab-c85ebb9a6867)
 
