@@ -42,7 +42,7 @@ CIRCUIT DIAGRAM OF LEGS UNIT
 ![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/20e07e8b-1e47-4fd8-a627-cee7f2391643)
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
----|---|--|--|--|
+---|---|--|--|--|--|
 1|Arduino|OTS|Arduino Mega 2560|1|-|
 2|Servo Motor|OTS|SG90|8|-|
 3|JUMPER WIRES |-|-|60|-|
@@ -51,9 +51,9 @@ sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 6|BREAD BOARD|-|-|2|-|
 ## 6.5 ADAPTOR SELECTION
 sl.no| components| QTY| VOLTAGE REQUIRED| CURRENT REQUIRED|
----|---|--|--|--|--|
+---|---|--|--|--|
 1|Arduino|1|-|300-400mA(EACH)|
-2|Servo Motor|8|5|40mA|
+2|Servo Motor|8|5V|40mA|
 Servo motor operating voltage=5V
 
 Stall Current =650mA
