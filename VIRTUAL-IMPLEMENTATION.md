@@ -42,7 +42,7 @@ CIRCUIT DIAGRAM OF LEGS UNIT
 ![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/20e07e8b-1e47-4fd8-a627-cee7f2391643)
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
----|---|--|--|--|--|
+---|---|--|--|--|
 1|Arduino|OTS|Arduino Mega 2560|1|-|
 2|Servo Motor|OTS|SG90|8|-|
 3|JUMPER WIRES |-|-|60|-|
