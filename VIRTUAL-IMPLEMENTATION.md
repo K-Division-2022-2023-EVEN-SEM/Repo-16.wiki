@@ -40,6 +40,34 @@ CIRCUIT DIAGRAM OF WAIST UNIT
 ![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/211c862e-d0b3-41b4-8f19-fb53790a81a4)
 CIRCUIT DIAGRAM OF LEGS UNIT
 ![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/20e07e8b-1e47-4fd8-a627-cee7f2391643)
+## 6.4 Bill of Material
+sl.no| components| Name of consumable| Specification| Qty| Fabrication|
+---|---|--|--|--|--|
+1|Arduino|OTS|Arduino Mega 2560|1|-|
+2|Servo Motor|OTS|SG90|8|-|
+3|JUMPER WIRES |-|-|60|-|
+4|Parts/Body Material|Foam Board|2mm|-|Blade|
+5|Adapter|OTS|5V|1|-|
+6|BREAD BOARD|-|-|2|-|
+## 6.5 ADAPTOR SELECTION
+sl.no| components| QTY| VOLTAGE REQUIRED| CURRENT REQUIRED|
+---|---|--|--|--|--|
+1|Arduino|1|-|300-400mA(EACH)|
+2|Servo Motor|8|5|40mA|
+Servo motor operating voltage=5V
+
+Stall Current =650mA
+
+No. of motors=8
+
+Factor of Safety=1.2
+
+Power required=8 X 650x10^-3 X1.2
+
+So the required current is 6.24A
+so the chosen adaptor is 5V and 10A
+
+ 
 
 
 
