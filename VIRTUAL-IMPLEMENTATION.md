@@ -7,27 +7,28 @@
 |4.|Indication|
 The knee unit is involved in walking and is associated with lower part of the robot whereas elbow unit and shoulder unit are involved in pull ups and chest streching and is associated with upper part. Indication unit helps in knowing whether the robot is performing exercise or not.
 
-#6.2
- 2D sketches
-
+##6.2  2D sketch's
 HAND
-![Autodesk Inventor Professional 2021 6_11_2023 8_19_36 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/33fe07e5-bcef-4ac2-b391-cd247110e380)
+![Autodesk Inventor Professional 2021 6_11_2023 8_19_36 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/9bc17a8c-185b-456a-b356-9f90ebd71bde)
+
 
 LEG
-![Autodesk Inventor Professional 2021 6_11_2023 8_21_32 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/70a72e0a-83f9-4ed5-a6cc-4ac005aa0df9)
+![Autodesk Inventor Professional 2021 6_11_2023 8_21_32 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/c7951403-161f-4eab-91cc-f4fc5de97294)
+
 
 MOTOR'S
-![Autodesk Inventor Professional 2021 6_11_2023 8_22_08 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/d707f2ca-1129-4b9b-b420-a8b0cfd0db3e)
-![Autodesk Inventor Professional 2021 6_11_2023 8_22_34 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/6d39963c-54d8-4216-87fd-534c7ea98862)
-![Autodesk Inventor Professional 2021 6_11_2023 8_23_02 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/4bc318ed-2b66-456d-8efb-68e428e0c7a4)
+![Autodesk Inventor Professional 2021 6_11_2023 8_22_34 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/44881fa2-d522-4acc-9b0a-5b274148788b)
+![Autodesk Inventor Professional 2021 6_11_2023 8_23_02 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/fd17221d-5f9b-4246-94fe-9b00953182f4)
+![Autodesk Inventor Professional 2021 6_16_2023 4_39_54 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/7ac16a16-dc2f-45f7-b94e-09ef12366ccb)
+
 
 BODY
+![Autodesk Inventor Professional 2021 6_11_2023 8_38_32 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/0a9f5c8a-98ef-42b1-8cb2-ba662b6c34a3)
 
-
-![Autodesk Inventor Professional 2021 6_11_2023 8_38_32 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/8a68b2a1-31eb-419f-a07e-2fee3d8b6920)
 
 3D MODEL
-![Autodesk Inventor Professional 2021 6_11_2023 8_20_45 PM](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/277d9278-4b4d-4e83-8a18-58cfdb337f18)
+![Autodesk Inventor Professional 2021 6_11_2023 8_20_45 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/4e53806b-df54-441c-88ed-798ed271b2bb)
+
 ## 6.3 FLOW CHART
 SHOULDER UNIT
 ![flow chart](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e5a2348-ff35-4e58-b0ab-c85ebb9a6867)
