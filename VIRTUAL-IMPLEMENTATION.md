@@ -7,7 +7,7 @@
 |4.|Indication|
 The knee unit is involved in walking and is associated with lower part of the robot whereas elbow unit and shoulder unit are involved in pull ups and chest streching and is associated with upper part. Indication unit helps in knowing whether the robot is performing exercise or not.
 
-##6.2  2D sketch's
+## 6.2  2D sketch's
 HAND
 ![Autodesk Inventor Professional 2021 6_18_2023 12_51_43 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/728ce4d8-1854-48aa-be52-88bb17a6f67e)
 
@@ -49,31 +49,19 @@ CIRCUIT DIAGRAM OF LEGS UNIT
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 ---|---|--|--|--|--|
-1|Arduino|OTS|Arduino Mega 2560|1|-|
-2|Servo Motor|OTS|SG90|8|-|
-3|JUMPER WIRES |-|-|60|-|
-4|Parts/Body Material|Foam Board|2mm|-|Blade|
-5|Adapter|OTS|5V|1|-|
-6|BREAD BOARD|-|-|2|-|
-## 6.5 ADAPTOR SELECTION
-sl.no| components| QTY| VOLTAGE REQUIRED| CURRENT REQUIRED|
----|---|--|--|--|
-1|Arduino|1|-|300-400mA(EACH)|
-2|Servo Motor|8|5V|40mA|
-Servo motor operating voltage=5V
+## 6.5 MOTOR SIZING
+volume of upper body=volume of dumbbell + volume of arms+ volume of main body
+volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3
 
-Stall Current =650mA
+## Motor 1(shoulder unit)
+mass=mass of acrylic sheet
+mass=volume * Density
+mass=20*1.18g/cm^3
+mass=23.6g
+Force=23.6 * 9.8
+T= F*r*FOS
+=0.23*0.02*1.5 Nm
+T=6.9*10^-3 kg-cm
 
-No. of motors=8
-
-Factor of Safety=1.2
-
-Power required=8 X 650x10^-3 X1.2
-
-So the required current is 6.24A
-so the chosen adaptor is 5V and 10A
-
- 
-
-
-
+## Motor 2(elbow unit)
+mass=
