@@ -9,25 +9,30 @@ The knee unit is involved in walking and is associated with lower part of the ro
 
 ##6.2  2D sketch's
 HAND
-![Autodesk Inventor Professional 2021 6_11_2023 8_19_36 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/9bc17a8c-185b-456a-b356-9f90ebd71bde)
-
+![Autodesk Inventor Professional 2021 6_18_2023 12_51_43 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/728ce4d8-1854-48aa-be52-88bb17a6f67e)
 
 LEG
 ![Autodesk Inventor Professional 2021 6_11_2023 8_21_32 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/c7951403-161f-4eab-91cc-f4fc5de97294)
 
 
 MOTOR'S
-![Autodesk Inventor Professional 2021 6_11_2023 8_22_34 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/44881fa2-d522-4acc-9b0a-5b274148788b)
+
 ![Autodesk Inventor Professional 2021 6_11_2023 8_23_02 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/fd17221d-5f9b-4246-94fe-9b00953182f4)
 ![Autodesk Inventor Professional 2021 6_16_2023 4_39_54 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/7ac16a16-dc2f-45f7-b94e-09ef12366ccb)
 
 
 BODY
-![Autodesk Inventor Professional 2021 6_11_2023 8_38_32 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/0a9f5c8a-98ef-42b1-8cb2-ba662b6c34a3)
+![Autodesk Inventor Professional 2021 6_18_2023 12_50_35 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/759c48e2-d8e4-41f2-88ca-e24c5bc6cfef)
 
+DUMBLE
+![Autodesk Inventor Professional 2021 6_18_2023 12_52_07 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/8d388856-84af-4752-b6a1-cd8854033d6d)
+
+WAIST AND HAND JOINT PIN
+![Autodesk Inventor Professional 2021 6_18_2023 12_51_11 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/1b3c291f-c55a-49de-ad53-8b9de289a8b0)
 
 3D MODEL
-![Autodesk Inventor Professional 2021 6_11_2023 8_20_45 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/4e53806b-df54-441c-88ed-798ed271b2bb)
+![Autodesk Inventor Professional 2021 6_18_2023 12_50_48 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/b1245064-821a-46b7-bb85-bc2a5f37978e)
+
 
 ## 6.3 FLOW CHART
 SHOULDER UNIT
