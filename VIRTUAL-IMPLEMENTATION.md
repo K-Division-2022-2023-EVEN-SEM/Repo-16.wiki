@@ -52,16 +52,17 @@ sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 ## 6.5 MOTOR SIZING
 volume of upper body=volume of dumbbell + volume of arms+ volume of main body
 volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3
+Density of acrylic sheet=1.18g/cm^3
 
 Motor 1(shoulder unit)
-mass=mass of acrylic sheet
-mass=volume * Density
-mass=20*1.18g/cm^3
-mass=23.6g
-Force=23.6 * 9.8
-T= F*r*FOS
-=0.23*0.02*1.5 Nm
-T=6.9*10^-3 kg-cm
+  mass=mass of acrylic sheet
+   mass=volume * Density
+   mass=20*1.18g/cm^3
+   mass=23.6g
+  Force=23.6 * 9.8
+  T= F*r*FOS
+    =0.23*0.02*1.5 Nm
+   T=6.9*10^-3 kg-cm
 
  Motor 2(elbow unit)
 mass=
