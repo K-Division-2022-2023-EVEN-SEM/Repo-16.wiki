@@ -59,7 +59,7 @@ Density of acrylic sheet=1.18g/cm^3
    mass=volume * Density
    mass=20*1.18g/cm^3
    mass=23.6g
-  Force=23.6 * 9.8
+  Force=23.6 * 9.8N
   T= F*r*FOS
     =0.23*0.02*1.5 Nm
    T=6.9*10^-3 kg-cm
@@ -69,6 +69,24 @@ volume=5cm^3+8cm^3=13cm^3
 mass=volume * Density
 mass=13*1.18
 mass=15.54g
-Force=15.54*9.8
+Force=15.54*9.8N
 T=F*r*FOS
+=0.015*0.34*1.5 Nm
+T=0.00765Nm
+=7.65*10^-3 kg-cm
+
+Motor 3(wrist unit)
+volume=8 cm^3
+Mass=volume * Density
+Mass=8*1.18
+Mass=9.44g
+Force=9.44*9.8N
+T=F*r*FOS
+=0.092*0.25*1.5 Nm
+=0.0345Nm
+T=3.45*10^-3 kg-cm
+CONCLUSION:The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Servo MG 995 model of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
+
+
+
 
