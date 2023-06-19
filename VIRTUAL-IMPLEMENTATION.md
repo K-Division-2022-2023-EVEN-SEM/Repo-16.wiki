@@ -95,4 +95,50 @@ For motor at wrist unit we use Tower pro servo SG-90 actuator
 |1 | Servo motor SG90 | 2 | 30V(5) | 4680mA|
 |2 | Servo motor MG995 | 4 | 30V(5) | 4680mA
 |3 | Arduino | 1 | 5V | 48mA|
+For Servo Motor SG 90
 
+I = load current * quantity * safety factor
+
+I=650mA x 2 x 1.2
+
+I=1560mA
+
+I=1.56A
+
+Required current adaptor: 5A
+
+Required voltage adaptor: 5V
+
+For Servo Motor MG 995
+
+I = load current * quantity * factor of safety
+
+I=650mA x 6 x 1.2
+
+I=4680mA
+
+I=4.68A
+
+Required current adaptor: 
+
+Required voltage adaptor: 
+
+For Servo Motor MG 995
+
+I = load current * quantity * factor of safety
+
+I=650mA x  x 1.2
+
+I=
+
+I=
+
+Required current adaptor: 
+
+Required voltage adaptor: 
+
+Because of same voltage drawn both the servo motor
+
+the required current is A hence  A adapter is available
+
+CHOSEN ADAPTER :  
