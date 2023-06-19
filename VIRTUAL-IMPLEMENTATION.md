@@ -85,8 +85,7 @@ T=F*r*FOS
 =0.092*0.25*1.5 Nm
 =0.0345Nm
 T=3.45*10^-3 kg-cm
-CONCLUSION:The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Servo MG 995 model of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
-
-
-
-
+ ##CONCLUSION
+The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Tower pro Servo MG 995 model and Tower pro SG-90 of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
+For motors at shoulder unit and elbow unit we use Tower pro Servo MG 995 actuator
+For motor at wrist unit we use Tower pro servo SG-90 actuator
