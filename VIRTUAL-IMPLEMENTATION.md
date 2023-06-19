@@ -89,3 +89,10 @@ T=3.45*10^-3 kg-cm
 The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Tower pro Servo MG 995 model and Tower pro SG-90 of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
 For motors at shoulder unit and elbow unit we use Tower pro Servo MG 995 actuator
 For motor at wrist unit we use Tower pro servo SG-90 actuator
+## 6.6 Adaptor selection
+|SI NO| component |voltage requried |current drawn|
+ | -- | -- | -- | --|
+|1 | Servo motor SG90 | 2 | 30V(5) | 4680mA|
+|2 | Servo motor MG995 | 4 | 30V(5) | 4680mA
+|3 | Arduino | 1 | 5V | 48mA|
+
