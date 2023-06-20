@@ -113,32 +113,27 @@ For Servo Motor MG 995
 
 I = load current * quantity * factor of safety
 
-I=650mA x 6 x 1.2
+I=650mA x 4 x 1.2
 
-I=4680mA
+I=3120mA
 
-I=4.68A
+I=3.12A
 
-Required current adaptor: 
+Required current adaptor: 3.5 A
 
-Required voltage adaptor: 
+Required voltage adaptor: 5 V
 
-For Servo Motor MG 995
+For Servo Motor SG 90
 
 I = load current * quantity * factor of safety
 
-I=650mA x  x 1.2
+I=650mA x2 x 1.2
 
-I=
+I=1560mA
 
-I=
+I=1.560A
 
-Required current adaptor: 
+Required current adaptor: 2 A
 
-Required voltage adaptor: 
+Required voltage adaptor: 5 V
 
-Because of same voltage drawn both the servo motor
-
-the required current is A hence  A adapter is available
-
-CHOSEN ADAPTER :  
