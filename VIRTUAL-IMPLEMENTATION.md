@@ -1,7 +1,7 @@
 ## 6.0 PRESENT SUBSYSTEM
 |SUBSYSTEM| NAME|
 |--|---------| 
-|1.|Knee unit|
+|1.|wrist unit|
 |2.|Elbow unit|
 |3.| shoulder unit|   
 |4.|Indication|
@@ -36,14 +36,26 @@ WAIST AND HAND JOINT PIN
 
 ## 6.3 FLOW CHART
 SHOULDER UNIT
-![flow chart](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e5a2348-ff35-4e58-b0ab-c85ebb9a6867)
+
 ## 6.4 CIRCUIT DIAGRAM
  
 ![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0265a202-e523-4316-801f-5bbf47a427d2)
 
 ## 6.4 Bill of Material
+
+## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 ---|---|--|--|--|--|
+1|Arduino|OTS|Arduino Mega 2560|1|-|
+2|Servo Motor|OTS|SG90|2|-|
+3|Servo Motor|OTS|Mg995|4|-|
+4|Parts/Body Material|Foam Board|2mm|-|Blade|
+5|Adapter|OTS|5V|1|-|
+6|Bread board|OTS|-|1|-|
+7|Adaptor|OTS|  10 A and 5V|1|-|
+8|Bluetooth|OTS|HC-05 Bluetooth serial module|1|-|
+9|Bolts|-|4-8mm|20|-|
+10|Body(upper +lower)|-|2to4 mm thicknessand density 1.18g/cubic cm|-|-|
 ## 6.5 MOTOR SIZING
 volume of upper body=volume of dumbbell + volume of arms+ volume of main body
 volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3
