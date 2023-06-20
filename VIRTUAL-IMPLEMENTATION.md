@@ -17,6 +17,7 @@ BODY
 LEG
 ![leg 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bcae1310-25b0-47fb-97c6-e214cc5c9092)
 
+3D PARTS
 
 HAND
 ![Autodesk Inventor Professional 2021 6_18_2023 12_51_43 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/728ce4d8-1854-48aa-be52-88bb17a6f67e)
