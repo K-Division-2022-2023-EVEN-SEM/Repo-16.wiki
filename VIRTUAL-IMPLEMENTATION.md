@@ -38,14 +38,9 @@ WAIST AND HAND JOINT PIN
 SHOULDER UNIT
 ![flow chart](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/0e5a2348-ff35-4e58-b0ab-c85ebb9a6867)
 ## 6.4 CIRCUIT DIAGRAM
- CIRCUIT DIAGRAM OF THE WHOLE ASSEMBLY
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/d9f075ac-7571-4021-aea2-a7be68e693a6)
-CIRCUIT DIAGRAM OF THE HANDS UNIT
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0331d8a0-c008-49f9-857f-0ddf9d5b0104)
-CIRCUIT DIAGRAM OF WAIST UNIT
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/211c862e-d0b3-41b4-8f19-fb53790a81a4)
-CIRCUIT DIAGRAM OF LEGS UNIT
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/20e07e8b-1e47-4fd8-a627-cee7f2391643)
+ 
+![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0265a202-e523-4316-801f-5bbf47a427d2)
+
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 ---|---|--|--|--|--|
