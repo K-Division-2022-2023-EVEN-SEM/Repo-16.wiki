@@ -39,15 +39,18 @@ SHOULDER UNIT
 ![Screenshot_20230620-102306_Drive](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/8d260361-22ef-4237-a5be-d48109df2c55)
 
 
-ELBOW UNIT
+##WRIST UNIT
 ![Screenshot_20230620-105414_WhatsApp](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/50e72d11-c94f-4b15-8e45-9dffebe6c0b1)
 
-WRIST UNIT 
+##ELBOW UNIT 
 ![Screenshot_20230620-102337_Drive](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/d4dc910c-bb05-497d-9448-83bbb5fa6afc)
 
-COMPLETE FLOW CHART
+##COMPLETE FLOW CHART
 ![Screenshot_20230620-102435_Drive](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/6c6855bb-b6ed-4312-9dd7-e488684ec990)
 
+Servo 1,2 are motors used in shoulders.
+Servo 3,4 are motors used in elbows.
+Servo 5,6 are motors used in wrist.
 
 ## 6.4 CIRCUIT DIAGRAM
  
