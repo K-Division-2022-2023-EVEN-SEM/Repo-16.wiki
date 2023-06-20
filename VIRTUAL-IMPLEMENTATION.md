@@ -70,9 +70,9 @@ sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 9|Bolts|-|4-8mm|20|-|
 10|Body(upper +lower)|-|2to4 mm thicknessand density 1.18g/cubic cm|-|-|
 ## 6.5 MOTOR SIZING
-volume of upper body=volume of dumbbell + volume of arms+ volume of main body
-volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3
-Density of acrylic sheet=1.18g/cm^3
+volume of upper body=volume of dumbbell + volume of arms+ volume of main body<br>
+volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3<br>
+Density of acrylic sheet=1.18g/cm^3<br>
 
   Motor 1(shoulder unit)
   mass=mass of acrylic sheet
