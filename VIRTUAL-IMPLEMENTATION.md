@@ -81,7 +81,11 @@ sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 9|Bolts|-|4-8mm|20|-|
 10|Body(upper +lower)|-|2to4 mm thicknessand density 1.18g/cubic cm|-|-|
 ## 6.5 MOTOR SIZING
-Motor 1(shoulder )
+volume of upper body=volume of dumbbell + volume of arms+ volume of main body<br>
+volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3<br>
+Density of acrylic sheet=1.18g/cm^3<br>
+
+  Motor 1(shoulder )
 TOTAL VOLUME=MG 995 box+upper arm+lower arm+SG 90 box+wrist
 =90.48+4.2+3.66+0.5+1.2=12.01
 mass=12.01*1.18=14.17
@@ -106,7 +110,6 @@ Force=1.41 *9.8=13.81N
 T=13.81*1*1.5
 =20.71 N-cm
 =0.02 kg-cm
-
 
  ##CONCLUSION
 The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Tower pro Servo MG 995 model and Tower pro SG-90 of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
