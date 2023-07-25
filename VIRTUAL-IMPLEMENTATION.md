@@ -81,41 +81,33 @@ sl.no| components| Name of consumable| Specification| Qty| Fabrication|
 9|Bolts|-|4-8mm|20|-|
 10|Body(upper +lower)|-|2to4 mm thicknessand density 1.18g/cubic cm|-|-|
 ## 6.5 MOTOR SIZING
-volume of upper body=volume of dumbbell + volume of arms+ volume of main body<br>
-volume=8cm^3+8cm^3+20cm^3+10cm^3+10cm^3=56cm^3<br>
-Density of acrylic sheet=1.18g/cm^3<br>
-
-  Motor 1(shoulder unit)
-  mass=mass of acrylic sheet
-   mass=volume * Density
-   mass=20*1.18g/cm^3
-   mass=23.6g
-  Force=23.6 * 9.8N
-  T= F*r*FOS
-    =0.23*0.02*1.5 Nm
-   T=6.9*10^-3 kg-cm
-
- Motor 2(elbow unit)
-volume=5cm^3+8cm^3=13cm^3
-mass=volume * Density
-mass=13*1.18
-mass=15.54g
-Force=15.54*9.8N
+Motor 1(shoulder )
+TOTAL VOLUME=MG 995 box+upper arm+lower arm+SG 90 box+wrist
+=90.48+4.2+3.66+0.5+1.2=12.01
+mass=12.01*1.18=14.17
+TOTAL MASS=14.17+(2*9)=32.17g
+mass= 14.17+18=32.17
+force= mass*9.8 
+     =32.17*9.8=315.266N
 T=F*r*FOS
-=0.015*0.34*1.5 Nm
-T=0.00765Nm
-=7.65*10^-3 kg-cm
+=315.266*15*1.5
+=7093.48 N-cm
+=7.09 kg-cm
 
-Motor 3(wrist unit)
-volume=8 cm^3
-Mass=volume * Density
-Mass=8*1.18
-Mass=9.44g
-Force=9.44*9.8N
-T=F*r*FOS
-=0.092*0.25*1.5 Nm
-=0.0345Nm
-T=3.45*10^-3 kg-cm
+MOTOR 2(elbow)
+Mass=lower arm+wrist+wrist motor=4.86+9=13.86g
+Force=13.86*9.8=135.82N
+T=135.82*9*1.5=1833.67 N-cm=1.833 kg-cm
+
+
+MOTOR 3(Wrist)
+mass=1.41g
+Force=1.41 *9.8=13.81N
+T=13.81*1*1.5
+=20.71 N-cm
+=0.02 kg-cm
+
+
  ##CONCLUSION
 The three motors used are in symmetry on both sides of body.As other parts including head and lower part of body is stationary. And based on the above calculations we conclude to select Tower pro Servo MG 995 model and Tower pro SG-90 of actuator as it is the motor having next highest torque available in market with a torque 10kg-cm operating at 4.8 to 7.2 voltage.
 For motors at shoulder unit and elbow unit we use Tower pro Servo MG 995 actuator
