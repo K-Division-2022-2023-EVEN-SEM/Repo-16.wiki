@@ -6,6 +6,8 @@
 |Nut&blot| | | | |0.002|52| |0.104| |32|3.328|
 |L clamp| | | | |0.018|10| |0.18| |32|5.76|
 |||||||||||Total|43.837|
+
+
 so the total embodied energy is 43.837
 
 
@@ -17,6 +19,8 @@ so the total embodied energy is 43.837
 |polythene sheet(body)|0.12|0.100|0.003|3.6*10^-5|0.0639|1| |0.0639| |45|2.8755|
 |Recycled mild steel| | | | |0.002|52| |0.104| |9|0.936|
 |||||||||||Total|14.301|
+
+
 So after using polythene sheets we reduce the embodied energy to 14.301 which indeed reduces the embodied
 energy by 33%
 And also to remove the L clamps we create the design in such a ay that the sheets gest fixed in each other 
