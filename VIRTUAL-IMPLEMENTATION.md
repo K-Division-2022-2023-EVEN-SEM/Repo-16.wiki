@@ -9,7 +9,8 @@ The knee unit is involved in walking and is associated with lower part of the ro
 
 ## 6.2  2D sketch's
 HAND
-![hand 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/4281f2f1-8444-46bc-bc1f-e130e76c56b4)
+![WhatsApp Image 2023-07-27 at 19 49 31](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/6a55ed82-dca4-44ea-b59c-faab87a12d97)
+
 
 BODY
 ![body 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/92fd186d-8f37-4b7f-a939-fa709cdac601)
