@@ -8,10 +8,6 @@
 The knee unit is involved in walking and is associated with lower part of the robot whereas elbow unit and shoulder unit are involved in pull ups and chest streching and is associated with upper part. Indication unit helps in knowing whether the robot is performing exercise or not.
 
 ## 6.2  2D sketch's
-HAND
-![WhatsApp Image 2023-07-27 at 19 49 31](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/6a55ed82-dca4-44ea-b59c-faab87a12d97)
-
-
 BODY
 ![body 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/92fd186d-8f37-4b7f-a939-fa709cdac601)
 
@@ -19,32 +15,37 @@ LEG
 ![leg 1](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254173/bcae1310-25b0-47fb-97c6-e214cc5c9092)
 
 3D PARTS
+FACE
+![WhatsApp Image 2023-07-27 at 19 49 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/45e35dac-e264-46a7-b792-667c91aad2ec)
 
 HAND
-![Autodesk Inventor Professional 2021 6_18_2023 12_51_43 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/728ce4d8-1854-48aa-be52-88bb17a6f67e)
+![WhatsApp Image 2023-07-27 at 19 49 31](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/15c48b35-d7f8-4cef-8b4b-c3fc3af28e8a)
+
 
 LEG
-![Autodesk Inventor Professional 2021 6_11_2023 8_21_32 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/c7951403-161f-4eab-91cc-f4fc5de97294)
+![WhatsApp Image 2023-07-27 at 19 49 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/652c4c73-b30b-433e-8c08-db1912117178)
+
 
 
 MOTOR'S
 
-![Autodesk Inventor Professional 2021 6_11_2023 8_23_02 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/fd17221d-5f9b-4246-94fe-9b00953182f4)
-![Autodesk Inventor Professional 2021 6_16_2023 4_39_54 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/7ac16a16-dc2f-45f7-b94e-09ef12366ccb)
+![WhatsApp Image 2023-07-27 at 19 49 33](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/19f1f8d1-2efd-4562-bbf2-7ba9be27fa13)
+![WhatsApp Image 2023-07-27 at 19 49 34](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/a009b016-a46f-4505-b58a-93312c68c279)
+
 
 
 BODY
-![Autodesk Inventor Professional 2021 6_18_2023 12_50_35 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/759c48e2-d8e4-41f2-88ca-e24c5bc6cfef)
+![WhatsApp Image 2023-07-27 at 19 49 32](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/3f7b601b-87e5-43ae-981b-8aab2ec1b9e8)
+
 
 DUMBLE
 ![Autodesk Inventor Professional 2021 6_18_2023 12_52_07 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/8d388856-84af-4752-b6a1-cd8854033d6d)
 
-WAIST AND HAND JOINT PIN
-![Autodesk Inventor Professional 2021 6_18_2023 12_51_11 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/1b3c291f-c55a-49de-ad53-8b9de289a8b0)
+BASE
+![WhatsApp Image 2023-07-27 at 19 49 34](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/4b6dab44-d68d-4c6c-b40b-a1bc6407f658)
 
 3D MODEL
-![Autodesk Inventor Professional 2021 6_18_2023 12_50_48 PM (2)](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/b1245064-821a-46b7-bb85-bc2a5f37978e)
-
+![WhatsApp Image 2023-07-27 at 19 49 32](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254223/63f41f79-41bf-4b91-a9a1-d8ce8e4b9de7)
 
 ## 6.3 FLOW CHART
 SHOULDER UNIT
@@ -66,8 +67,7 @@ Servo 5,6 are motors used in wrist.
 
 ## 6.4 CIRCUIT DIAGRAM
  
-![WhatsApp Image 2023-07-27 at 20 42 45](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0cab0a3a-6c53-4cea-be9c-c5a8a1e48e1b)
-
+![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0265a202-e523-4316-801f-5bbf47a427d2)
 
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
