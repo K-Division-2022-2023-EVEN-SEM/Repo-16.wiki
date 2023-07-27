@@ -52,34 +52,34 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 SL. No. | Subsystem
 ---------|---------|
-1 | Leg unit
-2 | Shoulder unit
-3 | Hands unit
-4 | Waist unit
+1 | wrist unit
+2 | body unit
+3 | elbow unit
+4 | Leg unit
 
  Interaction Details
 
 Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
 Spatial | no | no| no
-Data | no| yes| yes
-Material | yes | yes | no
+Data | no| no| no
+Material | no | yes | no
 
  
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4
 ------------|-------------|--------------|----------
 Spatial | no | no| no
-Data | no| no | yes
-Material | yes| yes | yes
+Data | no| no | no
+Material | no| yes | yes
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4
 ------------|-------------|--------------|----------
-Spatial | no| yes | no
-Data | yes| no | yes
-Material | yes| yes| yes
+Spatial | no| no | no
+Data | no| no | no
+Material |yes | yes| no
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 4| Subsystem 2 | Subsystem 3 | Subsystem 1
 ------------|-------------|--------------|----------
-Spatial | no | no | Yes
-Data | yes| yes | yes
-Material | no| no| yes
+Spatial | no | no | no
+Data | no| no | no
+Material | yes| no| no
