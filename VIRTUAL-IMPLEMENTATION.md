@@ -66,7 +66,8 @@ Servo 5,6 are motors used in wrist.
 
 ## 6.4 CIRCUIT DIAGRAM
  
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0265a202-e523-4316-801f-5bbf47a427d2)
+![WhatsApp Image 2023-07-27 at 20 42 45](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131254187/0cab0a3a-6c53-4cea-be9c-c5a8a1e48e1b)
+
 
 ## 6.4 Bill of Material
 sl.no| components| Name of consumable| Specification| Qty| Fabrication|
