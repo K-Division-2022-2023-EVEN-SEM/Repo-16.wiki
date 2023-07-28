@@ -20,3 +20,9 @@
 ![WhatsApp Image 2023-07-28 at 00 08 58](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/d91b7358-7816-4c28-b17f-f5e43ee655b4)
 
 ##BOM
+
+![WhatsApp Image 2023-07-28 at 10 26 04](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/5fd96773-ed66-4165-bb06-5fddba00231c)
+
+
+![WhatsApp Image 2023-07-28 at 10 25 00](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-16/assets/131239623/3ba76add-ee5f-4cbb-b2a9-b8376f2496b3)
+
